@@ -2,6 +2,21 @@ import { Project } from "../types/types";
 
 export const projects: Project[] = [
     {
+        "logoSrc": "/media/metrimunch.svg",
+        "name": "MetriMunch",
+        "url": "https://github.com/debashishsahoo/metrimunch",
+        "liveUrl": "https://metrimunch.com",
+        "tools": ["React", "TypeScript", "Supabase", "Python", "Tailwind CSS"],
+        "startDate": "Nov 2026",
+        "endDate": null,
+        "description": [
+            "Web app that shows the nutrition and price of Australian takeaway, groceries and drinks in one place.",
+            "Covers 260+ menu items and 5,600+ prices from Guzman y Gomez, Zambrero, Subway, Mad Mex and Grill'd, with every figure linked to its official source.",
+            "Lets users customise orders with live calorie, protein and price totals, find the best meal for their budget, compare items and keep a food diary.",
+            "Built with React, TypeScript, Supabase and Python, and installable as an offline-capable app."
+        ]
+    },
+    {
         "logoSrc": "/media/music_mates.png",
         "name": "MusicMates",
         "url": "https://github.com/debashishsahoo/music-mates-iOS",

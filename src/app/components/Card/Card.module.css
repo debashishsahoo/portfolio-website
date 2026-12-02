@@ -55,6 +55,33 @@
     flex-wrap: wrap;
 }
 
+.liveLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid #4dd0e1;
+    color: #4dd0e1;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.liveLink:hover,
+.liveLink:focus-visible {
+    background: #4dd0e1;
+    color: #0b2447;
+}
+
+.liveDot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
+}
+
 .roles {
     display: flex;
     flex-direction: column;

@@ -20,6 +20,7 @@ export type Project = {
     logoSrc: string,
     name: string,
     url: string,
+    liveUrl?: string,
     tools: string[],
     startDate: string,
     endDate: string | null,

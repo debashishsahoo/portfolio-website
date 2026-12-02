@@ -23,6 +23,7 @@ export default function Projects({ projects }: Props) {
                             image={item.logoSrc}
                             title={item.name}
                             url={item.url}
+                            liveUrl={item.liveUrl}
                             subtitle={item.tools}
                             startDate={item.startDate}
                             endDate={item.endDate}

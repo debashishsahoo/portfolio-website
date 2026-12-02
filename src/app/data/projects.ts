@@ -8,7 +8,7 @@ export const projects: Project[] = [
         "liveUrl": "https://metrimunch.com",
         "tools": ["React", "TypeScript", "Supabase", "Python", "Tailwind CSS"],
         "startDate": "Nov 2026",
-        "endDate": null,
+        "endDate": "Dec 2026",
         "description": [
             "Web app that shows the nutrition and price of Australian takeaway, groceries and drinks in one place.",
             "Covers 260+ menu items and 5,600+ prices from Guzman y Gomez, Zambrero, Subway, Mad Mex and Grill'd, with every figure linked to its official source.",
